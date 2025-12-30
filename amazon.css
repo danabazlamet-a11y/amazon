@@ -1,0 +1,577 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#header {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:linear-gradient(to right , rgb(0,62,51), rgb(4,113,74));
+    border: 1px solid transparent; 
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+}
+#logo-amazon:hover {
+    cursor: pointer;
+    border: 1px solid white;
+    margin:  1px;
+}
+#header a {
+    color: rgb(243, 247, 246); 
+    border: 1px solid transparent; 
+    text-decoration: none;
+    font-size: 15px;
+}
+#header a:hover {
+    border: 1px solid white;
+}
+#location {
+    width: 85px ;
+    margin: 4px;
+    padding:5px 1px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.header-group {
+    width: 881px;
+    display: flex; 
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.header-group:hover {
+    box-shadow: 5px 5px 8px rgb(49, 49, 49);
+}
+select {
+    font-family: "Segoe UI", Arial, sans-serif;
+    width: 60px;
+    height: 37px;
+    padding: 5px;
+    border-radius: 2px;
+    background-color: rgb(230,230,230);
+    color: rgb(102,102,102);
+}
+select:hover {
+    cursor: pointer;
+    color: black;
+    background-color: rgb(230,230,230) ;
+}
+option {
+    background-color: white;
+    color: black;
+    border: 5px solid orange ;
+}
+.search {
+    display: flex;
+}
+input[type="text"] {
+    width: 770px;
+    height: 37px;
+    padding: 5px;
+}
+#search {
+    width: 50px;
+    height: 37px;
+    background-color: rgb(181, 21, 117);
+}
+#search:hover {
+    cursor: pointer;
+    background-color: rgb(138, 19, 91);
+}
+#lang{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 7px;
+    margin: 10px;
+}
+#accounts{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    flex-wrap: wrap;
+    width: 135px;
+    padding: 10px 7px;
+    margin: 10px;
+}
+#orders{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    flex-wrap: wrap;
+    width: 70px ;
+    padding: 10px 3px;
+    margin: 10px;
+}
+#cart{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    padding: 15px 3px;  
+    margin: 10px;
+}
+#nav1 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: rgb(8,87,73);
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    width: 100%;
+    height: 38px;
+}
+#nav1 a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 6px 7px;
+    border: 1px solid transparent; 
+    margin: 0px 4px;
+}
+#nav1 a:hover {
+    border : 1px solid white;
+}
+#nav2 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 480;
+    display: flex;              
+    flex-direction: row;        
+    align-items: center;
+    gap: 8px;
+    margin: 20px;
+}
+#nav2 a {
+    color: rgb(102,107,105);
+    font-size: 13px;
+    text-decoration: none;
+}
+#nav2 a:hover {
+    text-decoration: underline;
+}
+#nav2 p {
+    margin: 0;
+    font-size: 10px;
+    color: rgb(102,107,105);
+}
+.b {
+    padding: 10px 0;
+}
+.product-page {
+    display: flex;
+    align-items: flex-start; 
+    gap: 40px;
+    padding: 20px;
+}
+.container-images {
+    display: flex;
+    align-items: flex-start; 
+    gap: 15px;
+}
+.o {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 0; 
+}
+.o img {
+    width: 40px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.big-img {
+    width: 400px;
+    cursor: pointer;
+}
+.product-info{
+    width: 700px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    border: 5px solid white;
+    align-items: flex-start;
+    margin: 30px;
+    margin-top: 0px;
+}
+.product-info p{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.product-info a{
+    text-decoration: none;
+    color:rgb(33,98,170);
+    font-size: 15px;
+}
+.product-info a:hover{
+    text-decoration: underline;
+}
+.rating {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    color: rgb(34, 34, 34);
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+button#AC {
+    background-color: rgb(22,29,38);
+    color: white;
+    border: none;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+p#bought {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    color: rgb(34, 34, 34);
+    margin-top: 5px;
+}
+hr {
+    width: 100%;
+}
+button#pi {
+    background-color: rgb(204,12,57);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-top: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+}
+#tt {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 25px;
+    color: rgb(204,12,57);  
+    margin-top: 10px;
+    font-weight: lighter;
+    margin-right: 7px;
+}
+#price {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 25px;
+    color: rgb(34,34,34);
+}
+span#price{
+    font-size: 25px;
+}
+.price {
+  font-size: 32px;
+}
+.cents {
+  font-size: 16px;
+  vertical-align: super;
+  margin: 0px;
+  gap:0px;
+}
+span {
+    margin: 0;
+    padding: 0;
+ }
+#lp {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(111,115,115);
+    font-size: small;
+}
+del#dells{
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(111,115,115);
+    font-size: small;
+    margin-left: 5px;
+}
+#si {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    color: rgb(111,115,115);
+    margin-top: 10px;
+    font-weight: bold;
+}
+#details{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+    color: rgb(111,115,115);
+    margin-top: 10px;
+    font-weight: bold;
+}
+span a{
+    font-size: 12px;
+    color: rgb(33,98,170);
+    text-decoration: none;
+}
+.fourboxes {
+    display: flex;
+    gap: 10px;
+    width: 600px;
+    padding: 5px;
+}
+.box {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(34,34,34);
+    border: 1px solid rgb(111,115,115);
+    border-radius: 8px;
+    width: 110px;
+    height: 90px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+ .price2 {
+    font-size: small; 
+}
+#box4 {
+    font-size: small;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+.box del {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(111,115,115);
+    font-size: small;
+}
+#box1:hover {
+    cursor: pointer;
+    border: 3px solid rgb(35, 79, 225);
+}
+#box2:hover {
+    cursor: pointer;
+    border: 3px solid rgb(35, 79, 225);
+}       
+#box3:hover {
+    cursor: pointer;
+    border: 3px solid rgb(35, 79, 225);
+}
+#box5:hover {
+    cursor: pointer;
+    border: 3px solid rgb(35, 79, 225);
+}
+.specs-table {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    color: rgb(34,34,34);
+    width: 300px;
+    border-collapse: separate;
+    border-spacing: 0 7px;
+}
+.description{
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: rgb(34,34,34);
+    margin-top: 10px;
+}
+.buy-info{
+    font-family: "Segoe UI", Arial, sans-serif;
+    border: 1px solid rgb(200,200,200);
+    padding: 13px;
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.buy-info a{
+    text-decoration: none;
+    color:rgb(33,98,170);
+}
+.buy-info a:hover{
+    color: rgb(3, 3, 66);
+}
+#InS {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 18px;
+    color: rgb(50,123,60);
+}
+#num {
+    font-family: "Segoe UI", Arial, sans-serif;
+    width: 100%;
+    height: 30px;
+    padding: 5px;
+    border-radius: 7px;
+    background-color: rgb(240,242,242);
+    color: black;
+}
+#num:hover {
+    cursor: pointer;
+    background-color: rgb(200,200,200) ;
+    border: 2px solid gray;
+    color: black;   
+}
+.info-table {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: small;
+    color: rgb(34,34,34);
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 7px;
+}
+.gift-option {
+    margin-top: 10px;
+    font-size: small;
+}
+button#add {
+    background-color: rgb(255,216,20);
+    color: black;
+    border: none;
+    height: 30px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+button#add:hover{
+    background-color: rgb(248, 201, 16);
+}
+button#buy {
+    background-color: rgb(255,164,28);
+    color: black;
+    border: none;
+    height: 30px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+button#buy:hover {
+    background-color:rgb(255,132,0) ;
+}
+button#wish {
+    background-color: white;
+    color: black;
+
+    border: 1px solid black;
+    height: 30px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+.buy-info button:hover {
+    cursor: pointer;
+}
+.footer1 a{
+    background-color: rgb(55,71,90);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color : white;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-decoration: none;
+    font-size: small;
+}
+.footer1 :hover{
+    background-color: rgb(72,87,105);
+}
+.footer2 {
+    background-color: rgb(35,47,62);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 350px;
+}
+#container-f2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:60px;
+}
+#container-f2  a{
+    display: flex;
+    flex-direction: column;
+    color : rgb(197,221,221);
+    text-decoration: none;
+    font-size: smaller;
+    justify-content: space-between;
+    margin: 10px;
+}
+#container-f2 a:hover {
+    text-decoration: underline;
+}
+#container-f2 h4 {
+    margin: 10px;
+}
+#fofo{
+    width: 100%;
+    height: 1px;
+    background-color : rgb(197,221,221);
+    border: none;
+    margin: 0;
+}
+.footer3{
+    background-color: rgb(35,47,62);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 180px;
+}
+.footer3 a{
+    font-family: "Segoe UI", Arial, sans-serif;
+    color:  rgb(197,221,221);
+    text-decoration: none;
+    border:1px solid rgb(197,221,221);
+    font-size: small;
+    height: 10px;
+    width: 150px;
+}
+
+.footer3 span {
+    font-size: small;
+}
+.footer3 :hover {
+    cursor: pointer;
+}
+.lang{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 7px;
+    margin: 10px;
+}
+#country{
+    display: flex;
+}
+.footer4 {
+    background-color: rgb(35,47,62); 
+    color: rgb(197,221,221);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 12px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
